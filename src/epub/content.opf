@@ -76,8 +76,9 @@
 		<link href="https://en.wikipedia.org/wiki/Frederick_McCubbin" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80106573.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Col Choat</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Choat, Col</meta>
+		<dc:contributor id="transcriber-1">Colin Choat</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Choat, Colin</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Col Choat</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">David Grigg</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Grigg, David</meta>
